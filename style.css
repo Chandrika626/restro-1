@@ -1,0 +1,120 @@
+body{
+    background-image: url("https://img.magnific.com/free-photo/abstract-blur-coffee-shop-cafe-interior_74190-6342.jpg?semt=ais_hybrid&w=740&q=80");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+    line-height: 1.6;
+}
+h1{
+    color: rgb(50, 12, 239);
+    text-align: center;
+    font-size: 40px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    text-shadow: 3px 3px 5px gray;
+    margin-bottom: 20px;
+}
+
+h2{
+    color: darkred;
+    text-align: center;
+    text-decoration: underline;
+    text-underline-offset: 6px;
+    margin-bottom: 15px;
+}
+
+h3{
+    color: brown;
+    text-transform: capitalize;
+    letter-spacing: 1px;
+}
+
+p{
+    color: navy;
+    font-size: 18px;
+    text-align: justify;
+    line-height: 1.8;
+    text-indent: 30px;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+    background-color: rgb(164, 12, 12);
+    margin-bottom: 20px;
+    border: 4px solid gold;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px gray;
+}
+
+th{
+    background-color: #8B0000;
+    color: white;
+    padding: 15px;
+    border: 2px solid gold;
+}
+
+td{
+    padding: 15px;
+    border: 2px solid gold;
+    color: white;
+}
+
+tr:hover{
+    background-color: #fff8dc;
+}
+
+
+
+ol{
+    color: maroon;
+    line-height: 2;
+    padding-left: 30px;
+}
+
+ul{
+    color: darkgreen;
+    line-height: 2;
+    padding-left: 30px;
+    list-style-type: square;
+}
+
+li{
+    font-size: 18px;
+}
+
+
+
+img{
+    border-radius: 12px;
+    border: 3px solid orange;
+    box-shadow: 4px 4px 12px gray;
+}
+
+hr{
+    border: none;
+    height: 3px;
+    background-color: orange;
+    width: 80%;
+    margin: 20px auto;
+}
+
+center{
+    margin: 10px;
+    padding: 10px;
+}
+
+b{
+    color: crimson;
+    font-size: 20px;
+}
+
+i{
+    color: darkorange;
+    font-style: italic;
+}
